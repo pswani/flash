@@ -1,0 +1,13 @@
+Prompt,Answer,Reverse
+What makes a prompt easier to follow?,"A clear task, relevant context and specific expectations or constraints.",
+How should you assess whether a prompt revision helps?,Test the revised prompt against the same representative examples and evaluate the outputs.,
+Can a prompt alone enforce access permissions?,No. Access permissions must be enforced by application controls.,
+Does a well-written prompt guarantee a correct response?,"No. Validate facts, format and task performance.",
+What does multimodal AI mean?,"A model or system can work with more than one type of information, such as text and images.",
+Does multimodal mean a model supports every input and output type?,No. Supported modalities and combinations depend on the model.,
+Do additional modalities guarantee a better answer?,"No. Input quality, model support and evaluation still matter.",
+What is a hallucination in generative AI?,An output that presents unsupported or incorrect content as if it were factual.,
+How can retrieval help reduce hallucinations?,"It can supply relevant evidence, but the evidence and generated claims still need verification.",
+Why is a fluent or repeatable answer not proof of accuracy?,A model can consistently produce convincing but incorrect or biased claims.,
+How should bias be evaluated?,"Test relevant tasks and groups, examine outcomes and monitor failures over repeated runs.",
+Why does current retrieved context not mean the model has learned a new fact?,The context changes the input at inference time; the model's weights remain unchanged.,

@@ -1,0 +1,12 @@
+# Local scratch files and generated output
+/tmp/
+/outputs/
+/docs/requirements
+
+*.tmp
+*.temp
+.DS_Store
+__pycache__/
+*.py[cod]
+docs/AI_Assisted_SDLC.pdf
+docs/Recall flashcard app PRD and vision.pdf
